@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Rising Doors LLC - Garage Door Spring Repair News</title>
+    <link>https://{username}.github.io/{repo}</link>
+    <description>Latest garage door spring repair news and tips from Rising Doors LLC in Phoenix, AZ.</description>
+    <language>en-us</language>
+    <lastBuildDate>Wed, 29 Apr 2026 07:46:51 GMT</lastBuildDate>
+    <atom:link href="https://{username}.github.io/{repo}/feed.xml" rel="self" type="application/rss+xml"/>
+    <managingEditor>info@risingdoors.com (Rising Doors LLC)</managingEditor>
+    <webMaster>info@risingdoors.com (Rising Doors LLC)</webMaster>
+    
+  </channel>
+</rss>
